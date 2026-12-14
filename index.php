@@ -1,8 +1,8 @@
 <?php
 
-// $domain = 'http://localhost/altranstravel.web.id/';
-$domain = 'https://altranstravel.web.id/';
-$brand = 'AL Trans Travel Grup';
+// $domain = 'http://localhost/altrans-travel.web.id/';
+$domain = 'https://altrans-travel.web.id/';
+$brand = 'ALTrans Travel';
 $logoShared = 'src/img/harga-travel.jpg';
 $logo = 'src/img/logo.jpg';
 $logoPanjang = 'src/img/logo.jpg';
